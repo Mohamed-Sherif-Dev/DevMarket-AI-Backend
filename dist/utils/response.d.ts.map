@@ -1,0 +1,1 @@
+{"version":3,"file":"response.d.ts","sourceRoot":"","sources":["../../src/utils/response.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAA;AAElC,wBAAgB,eAAe,CAC7B,GAAG,EAAE,QAAQ,EACb,IAAI,EAAE,GAAG,EACT,OAAO,SAAY,EACnB,UAAU,SAAM,sCAOjB;AAED,wBAAgB,aAAa,CAC3B,GAAG,EAAE,QAAQ,EACb,OAAO,SAAyB,EAChC,UAAU,SAAM,EAChB,MAAM,CAAC,EAAE,GAAG,sCAOb"}
